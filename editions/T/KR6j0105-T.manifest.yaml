@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0105/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0105/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 九品往生阿彌陀三摩地集陀羅尼經
+  identifiers:
+    krp: KR6j0105
+    cbeta: T19n0933
+    cbeta_old_id: T19n0933
+    authorityid: CA0001875
+    json_key: T0933
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0933.xml
+    old_id: T19n0933
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0105_000-T.yaml, hash: 'sha256:fec0e6be518d923b0b3319e2da480c6d4450fd1178b6a82b0c6ce30fc7b52804'}
+  - {seq: 1, filename: KR6j0105_001-T.yaml, hash: 'sha256:3227e1f724f6a505486a657b304bf741c455b0c5602a89fe7f15777b52b6e0f8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0105_000-T.markers.yaml, hash: 'sha256:ee0b7636f9a3569a92e85cca7f27259c3edb8b2e0e14ca2230b1f350c55807e7'}
+  - {seq: 1, role: markers, filename: assets/KR6j0105_001-T.markers.yaml, hash: 'sha256:65ff5c91e1f61c2c9ff1bba6ab1c8eed7658b7467bbf0b9ce0d2894deb8df088'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0105_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 827
+  label: '九品往生阿彌陀三摩地集陀
+
+    羅尼經'
+  type: juan
+  level: 1
+hash: sha256:912dca64f1b6102996d5b6e0f4128233e871e2adc12652347f48f8f6937804f9

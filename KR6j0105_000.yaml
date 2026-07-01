@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0105/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 九品往生阿彌陀三摩地集陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0933.xml
+    old_id: T19n0933
+hash: sha256:fec0e6be518d923b0b3319e2da480c6d4450fd1178b6a82b0c6ce30fc7b52804
