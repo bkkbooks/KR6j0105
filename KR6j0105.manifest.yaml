@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0105_000.yaml, hash: 'sha256:fec0e6be518d923b0b3319e2da480c6d4450fd1178b6a82b0c6ce30fc7b52804'}
-  - {seq: 1, filename: KR6j0105_001.yaml, hash: 'sha256:7dfb2e1250a049fb0b464a2be4eccb531aac29b1360d6e481259b490ad529b2a'}
+  - {seq: 1, filename: KR6j0105_001.yaml, hash: 'sha256:3227e1f724f6a505486a657b304bf741c455b0c5602a89fe7f15777b52b6e0f8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0105_001.markers.yaml, hash: 'sha256:03248f4ef243e7ca72387c1c2dcfa90537a9a969b5b6c1ae01034415779d7a7a'}
+  - {seq: 0, role: markers, filename: assets/KR6j0105_000.markers.yaml, hash: 'sha256:e8d4f6370a4f06c9c5580c0c5f42fc13cb8cc775fac3e9ff172cd329ed846253'}
+  - {seq: 1, role: markers, filename: assets/KR6j0105_001.markers.yaml, hash: 'sha256:f1b188ace942078eca7c05b63e3f670fa36d27fabf620cbe3c8658a9e7dc14e8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -41,7 +42,4 @@ table_of_contents:
     羅尼經'
   type: juan
   level: 1
-hash: sha256:53f32c1e9180eae8986c0b4f5e570e2273437a1b956f500dca292e72a7480509
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:2b26a2de0589d20d2f6013b6b85eabc5e10ad2498a023096dd9e3c0cfba20607
